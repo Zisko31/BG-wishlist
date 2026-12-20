@@ -3360,6 +3360,226 @@
       ],
       "myNote": "À garder pour plus tard, si on accroche à Marvel Champions.",
       "updatedAt": "2026-11-16"
+    },
+    {
+      "id": "seti",
+      "name": "SETI : Recherche d'Intelligence Extraterrestre",
+      "bggName": "SETI: Search for Extraterrestrial Intelligence",
+      "pitch": "Science-fiction réaliste : sondes, télescopes et découverte progressive d'espèces extraterrestres sur un système solaire qui tourne",
+      "status": "etudier",
+      "price": 62.95,
+      "priceSrc": "Philibert",
+      "playersMin": 1,
+      "playersMax": 4,
+      "playersBest": "2-3",
+      "durMin": 90,
+      "durMax": 150,
+      "age": 14,
+      "weight": 3.8,
+      "rules": 4,
+      "strategy": 5,
+      "luck": 2,
+      "twoPlayer": 4,
+      "modes": [
+        "compet"
+      ],
+      "image": "https://www.ludum.fr/53200-large_default/seti-search-for-extraterrestrial-intelligence.jpg",
+      "photos": [
+        "https://www.ludum.fr/53199-large_default/seti-search-for-extraterrestrial-intelligence.jpg",
+        "https://www.ludum.fr/53197-large_default/seti-search-for-extraterrestrial-intelligence.jpg"
+      ],
+      "description": "Chaque joueur dirige un institut scientifique qui cherche des traces de vie extraterrestre. On lance des sondes vers les planètes, on scanne des secteurs du ciel avec des télescopes, on développe des technologies et on joue des cartes (toutes différentes) aux effets variés.\nLe plateau représente le système solaire, dont les anneaux tournent au fil de la partie : il faut anticiper les positions des planètes. Quand assez de traces sont réunies, une espèce extraterrestre est révélée et apporte ses propres règles et cartes. 5 manches, montée en puissance progressive.",
+      "pros": [
+        "Thème spatial fort et bien rendu (rare dans un jeu expert)",
+        "Très peu de hasard : tout repose sur les choix",
+        "Fonctionne bien à 2, parfois sous les 2 h",
+        "Découverte des espèces extraterrestres renouvelle les parties"
+      ],
+      "cons": [
+        "Jeu expert (14 ans et +) : beaucoup de choix au départ",
+        "Peu d'interaction directe, chacun développe son institut",
+        "Ni deck building ni enchères"
+      ],
+      "ratings": [
+        {
+          "site": "BoardGameGeek (via Ludum)",
+          "score": 8.4,
+          "max": 10,
+          "url": "https://www.ludum.fr/gestion-optimisation/seti-search-for-extraterrestrial-intelligence-8480",
+          "note": "Complexité 3,8/5"
+        },
+        {
+          "site": "MyLudo (via Ludum)",
+          "score": 8.4,
+          "max": 10,
+          "url": "https://www.ludum.fr/gestion-optimisation/seti-search-for-extraterrestrial-intelligence-8480"
+        },
+        {
+          "site": "Ludum (clients)",
+          "score": 4.36,
+          "max": 5,
+          "count": 11,
+          "url": "https://www.ludum.fr/gestion-optimisation/seti-search-for-extraterrestrial-intelligence-8480"
+        },
+        {
+          "site": "Philibert (internautes)",
+          "score": 4.6,
+          "max": 5,
+          "url": "https://www.philibertnet.com/fr/iello/141888-seti-search-for-extraterrestrial-intelligence-3701551704290.html"
+        },
+        {
+          "site": "Play-In (clients)",
+          "score": 5,
+          "max": 5,
+          "url": "https://www.play-in.com/fr/produit/558992/seti"
+        },
+        {
+          "site": "Gus&Co",
+          "score": 5,
+          "max": 5,
+          "url": "https://gusandco.net/2025/01/05/seti-jeu-de-societe-exploration-spatiale-critique/",
+          "note": "Thème et profondeur salués ; interaction limitée, « jeu solo à plusieurs »"
+        },
+        {
+          "site": "Vin d'jeu",
+          "score": 10,
+          "max": 10,
+          "count": 2,
+          "url": "https://www.vindjeu.eu/prd/2025/01/12/seti-recherche-dintelligence-extraterrestre/",
+          "note": "Vin d'jeu d'l'année"
+        },
+        {
+          "site": "Tric Trac (forum)",
+          "score": null,
+          "max": null,
+          "url": "https://forum.trictrac.net/t/seti-search-for-extra-terrestrial-intelligence-cge-iello/221208?page=5",
+          "note": "À 2 : « on est passé sous la barre des 2h »"
+        }
+      ],
+      "awards": [
+        "Diamant d'Or 2025",
+        "Deutscher Spiele Preis 2025",
+        "Vin d'jeu d'l'année"
+      ],
+      "links": [
+        {
+          "label": "Critique Gus&Co",
+          "url": "https://gusandco.net/2025/01/05/seti-jeu-de-societe-exploration-spatiale-critique/"
+        }
+      ],
+      "myNote": "Préféré à Endeavor : L'Âge de la Voile (moins bon à 2).",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "old-kings-crown",
+      "name": "The Old King's Crown",
+      "bggName": "The Old King's Crown",
+      "pitch": "Conquête d'un royaume en ruine : enchères, bluff et cartes jouées face cachée, avec 4 factions asymétriques",
+      "status": "etudier",
+      "price": 80.9,
+      "priceSrc": "Philibert",
+      "playersMin": 1,
+      "playersMax": 4,
+      "playersBest": "2-3",
+      "durMin": 60,
+      "durMax": 120,
+      "age": 12,
+      "weight": 3.7,
+      "rules": 4,
+      "strategy": 5,
+      "luck": 1,
+      "twoPlayer": 4,
+      "modes": [
+        "compet"
+      ],
+      "image": "https://www.ludum.fr/49257-large_default/the-old-king-s-crown.jpg",
+      "photos": [
+        "https://www.ludum.fr/49258-large_default/the-old-king-s-crown.jpg",
+        "https://www.ludum.fr/49259-large_default/the-old-king-s-crown.jpg"
+      ],
+      "description": "Le vieux roi a disparu : chaque joueur incarne un héritier à la tête d'une faction (noblesse, rebelles…) qui veut s'emparer du trône. Chaque année se joue en 4 saisons : on remporte des pouvoirs aux enchères, on place son Héraut ouvertement sur un lieu convoité, puis on joue des cartes face cachée dans les régions du royaume. Les affrontements sont révélés en même temps.\nChaque carte jouée risque d'être perdue : il faut gérer l'appauvrissement de sa main tout en débloquant de nouvelles cartes. Le premier à atteindre et garder le niveau d'influence requis gagne.",
+      "pros": [
+        "Tes mécaniques préférées : enchères, gestion/construction de deck, bluff",
+        "Vrai plateau superbe, illustrations et matériel A+",
+        "Quasiment pas de hasard, factions très différentes",
+        "Très bien noté partout"
+      ],
+      "cons": [
+        "Exigeant (complexité 3,7/5) et punitif : déroutant au début",
+        "Interaction très frontale, peut être « méchant »",
+        "Avis partagés à 2 : jugé idéal par certains, Vin d'jeu conseille 3-4",
+        "Prix élevé (80,90 €)"
+      ],
+      "ratings": [
+        {
+          "site": "BoardGameGeek (via Ludum)",
+          "score": 8,
+          "max": 10,
+          "url": "https://www.ludum.fr/conquete-affrontement/the-old-king-s-crown-14086",
+          "note": "Complexité 3,7/5"
+        },
+        {
+          "site": "MyLudo (via Ludum)",
+          "score": 8,
+          "max": 10,
+          "url": "https://www.ludum.fr/conquete-affrontement/the-old-king-s-crown-14086"
+        },
+        {
+          "site": "Philibert (internautes)",
+          "score": 5,
+          "max": 5,
+          "count": 2,
+          "url": "https://www.philibertnet.com/en/kolossal-games/176657-the-old-king-s-crown-3760372236410.html"
+        },
+        {
+          "site": "Tric Trac",
+          "score": 7.8,
+          "max": 10,
+          "count": 6,
+          "url": "https://trictrac.net/jeu-de-societe/the-old-kings-crown",
+          "note": "« Frontal, potentiellement méchant » mais vite lancé"
+        },
+        {
+          "site": "Vin d'jeu",
+          "score": 10,
+          "max": 10,
+          "count": 1,
+          "url": "https://www.vindjeu.eu/prd/2026/12/05/the-old-kings-crown/",
+          "note": "Conseillé à 3-4 joueurs ; ~2 h"
+        },
+        {
+          "site": "Meeple Mountain",
+          "score": 4,
+          "max": 5,
+          "url": "https://www.meeplemountain.com/reviews/the-old-kings-crown/",
+          "note": "Note convertie BGG ; déroutant au début, riche ensuite"
+        },
+        {
+          "site": "Zatu",
+          "score": 10,
+          "max": 10,
+          "url": "https://zatu.com/blogs/reviews/the-old-kings-crown-review",
+          "note": "« Le seul 10 que j'aie jamais donné »"
+        },
+        {
+          "site": "Coop Board Games",
+          "score": null,
+          "max": null,
+          "url": "https://coopboardgames.com/?p=28892",
+          "note": "« Two players is the cleanest count »"
+        }
+      ],
+      "awards": [
+        "Golden Geek – meilleur artwork et présentation"
+      ],
+      "links": [
+        {
+          "label": "Critique Vin d'jeu",
+          "url": "https://www.vindjeu.eu/prd/2026/12/05/the-old-kings-crown/"
+        }
+      ],
+      "myNote": "",
+      "updatedAt": "2026-12-20"
     }
   ]
 }
